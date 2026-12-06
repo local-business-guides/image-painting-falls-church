@@ -28,6 +28,9 @@
 - [Deck builder Falls Church | Image Painting](https://local-business-guides.github.io/image-painting-falls-church/deck-builder-falls-church/): Deck builder Falls Church homeowners can plan deck work with a written estimate and careful prep. Call Image Painting to discuss your project.
 - [Dry wall contractor Falls Church | Image Painting](https://local-business-guides.github.io/image-painting-falls-church/dry-wall-contractor-falls-church/): Dry wall contractor Falls Church for wall repairs and paint-ready results, with a written estimate from Image Painting. Call to talk through the work.
 
+## Newsroom
+- [Falls Church Homeowners Can Explore Image Painting's New Washington, DC Guide](https://local-business-guides.github.io/image-painting-falls-church/news/2026-12-06-falls-church-homeowners-can-explore-image-painting/): Image Painting has released a guide about house painters in Washington, DC, with a video, podcast episode and SoundCloud audio version. (2026-12-06)
+
 ## Pages
 - [House Painters Washington DC in Falls Church, Virginia](https://local-business-guides.github.io/image-painting-falls-church/): Get careful interior and exterior painting, drywall repair, and more from a Falls Church team serving Northern Virginia. Call +1703-936-2810.
 - [About and Contact Image Painting](https://local-business-guides.github.io/image-painting-falls-church/about/): About Image Painting, Falls Church.
@@ -35,4 +38,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/image-painting-falls-church/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/image-painting-falls-church/news/rss.xml)
 - [Main resource site](https://image-painting-falls-church.localwebsites.chatgpt.site)
